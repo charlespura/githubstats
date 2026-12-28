@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-27T02:56:46.246Z",
+  "generated_at": "2026-12-28T03:29:27.685Z",
   "pages": {
     "base_url": "https://charlespura.github.io/gtihubstats"
   },
   "user": {
     "login": "charlespura",
     "name": "Charles Pura",
-    "repos": 99,
+    "repos": 100,
     "followers": 28,
     "following": 5
   },
   "range": {
     "from": "2025-12-28",
-    "to": "2026-12-27"
+    "to": "2026-12-28"
   },
   "contributions": {
-    "total": 5350
+    "total": 5175
   },
   "streaks": {
     "current": {
-      "days": 288,
+      "days": 289,
       "from": "2026-03-15",
-      "to": "2026-12-27"
+      "to": "2026-12-28"
     },
     "longest": {
-      "days": 288,
+      "days": 289,
       "from": "2026-03-15",
-      "to": "2026-12-27"
+      "to": "2026-12-28"
     }
   },
   "milestones": {
-    "current": 288,
+    "current": 289,
     "next": 365,
     "previous": 180,
-    "progress": 0.5837837837837838,
+    "progress": 0.5891891891891892,
     "milestones": [
       7,
       14,
@@ -63,10 +63,6 @@
     "weeks": 16,
     "max": 190,
     "days": [
-      {
-        "date": "2026-09-07",
-        "count": 4
-      },
       {
         "date": "2026-09-08",
         "count": 2
@@ -509,17 +505,21 @@
       },
       {
         "date": "2026-12-27",
-        "count": 2
+        "count": 33
+      },
+      {
+        "date": "2026-12-28",
+        "count": 4
       }
     ]
   },
   "languages": [
     {
-      "name": "JavaScript",
+      "name": "TypeScript",
       "repos": 21
     },
     {
-      "name": "TypeScript",
+      "name": "JavaScript",
       "repos": 21
     },
     {
@@ -567,14 +567,14 @@
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
         "stars": 1,
-        "pushed_at": "2026-12-26T10:15:01Z",
+        "pushed_at": "2026-12-27T10:28:24Z",
         "description": "Config files for my GitHub profile."
       },
       {
         "name": "gtihubstats",
         "url": "https://github.com/charlespura/gtihubstats",
         "stars": 1,
-        "pushed_at": "2026-12-26T03:29:07Z",
+        "pushed_at": "2026-12-27T02:56:47Z",
         "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
       },
       {
@@ -592,30 +592,40 @@
         "description": "First-person horror-mystery game set in the ATIERA Hotel (Godot 4)"
       },
       {
-        "name": "To-Do-List-Python",
-        "url": "https://github.com/charlespura/To-Do-List-Python",
+        "name": "charlespura.github.io",
+        "url": "https://github.com/charlespura/charlespura.github.io",
         "stars": 0,
-        "pushed_at": "2026-12-24T06:29:33Z",
+        "pushed_at": "2026-12-28T03:28:18Z",
         "description": ""
       },
       {
-        "name": "atiera-hotel-restaurant-demo",
-        "url": "https://github.com/charlespura/atiera-hotel-restaurant-demo",
+        "name": "hardware-ims",
+        "url": "https://github.com/charlespura/hardware-ims",
         "stars": 0,
-        "pushed_at": "2026-12-21T11:59:41Z",
-        "description": ""
+        "pushed_at": "2026-12-27T18:32:38Z",
+        "description": "Inventory, online ordering & POS for a hardware store — Laravel 13, Inertia, React, TypeScript, Tailwind"
       }
     ],
     "recent": [
       {
+        "name": "charlespura.github.io",
+        "url": "https://github.com/charlespura/charlespura.github.io",
+        "pushed_at": "2026-12-28T03:28:18Z"
+      },
+      {
+        "name": "hardware-ims",
+        "url": "https://github.com/charlespura/hardware-ims",
+        "pushed_at": "2026-12-27T18:32:38Z"
+      },
+      {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
-        "pushed_at": "2026-12-26T10:15:01Z"
+        "pushed_at": "2026-12-27T10:28:24Z"
       },
       {
         "name": "gtihubstats",
         "url": "https://github.com/charlespura/gtihubstats",
-        "pushed_at": "2026-12-26T03:29:07Z"
+        "pushed_at": "2026-12-27T02:56:47Z"
       },
       {
         "name": "Atiera-Hotel-And-Restaurant",
@@ -626,16 +636,6 @@
         "name": "To-Do-List-Python",
         "url": "https://github.com/charlespura/To-Do-List-Python",
         "pushed_at": "2026-12-24T06:29:33Z"
-      },
-      {
-        "name": "atiera-night-shift",
-        "url": "https://github.com/charlespura/atiera-night-shift",
-        "pushed_at": "2026-12-23T10:38:19Z"
-      },
-      {
-        "name": "atiera-hotel-restaurant-demo",
-        "url": "https://github.com/charlespura/atiera-hotel-restaurant-demo",
-        "pushed_at": "2026-12-21T11:59:41Z"
       }
     ]
   }
