@@ -50,4 +50,4 @@ Open `index.html` in a browser (or serve the folder with any static server). The
 
 ---
 
-Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
+Built by [Charles Pura](https://charlespura.vercel.app) · [GitHub](https://github.com/charlespura)
