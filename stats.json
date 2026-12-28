@@ -1,12 +1,14 @@
 {
-  "generated_at": "2026-12-28T03:29:27.685Z",
+  "generated_at": "2026-12-28T06:05:13.316Z",
   "pages": {
-    "base_url": "https://charlespura.github.io/gtihubstats"
+    "base_url": "https://charlespura.github.io/githubstats"
   },
   "user": {
     "login": "charlespura",
     "name": "Charles Pura",
-    "repos": 100,
+    "repos": 106,
+    "public_repos": 98,
+    "private_repos": 8,
     "followers": 28,
     "following": 5
   },
@@ -15,7 +17,7 @@
     "to": "2026-12-28"
   },
   "contributions": {
-    "total": 5175
+    "total": 5372
   },
   "streaks": {
     "current": {
@@ -50,18 +52,18 @@
   },
   "highlights": {
     "best_day": {
-      "date": "2026-12-05",
-      "count": 190
+      "date": "2026-12-28",
+      "count": 198
     },
     "best_week": {
-      "from": "2026-12-19",
-      "to": "2026-12-25",
-      "total": 435
+      "from": "2026-12-22",
+      "to": "2026-12-28",
+      "total": 457
     }
   },
   "heatmap": {
     "weeks": 16,
-    "max": 190,
+    "max": 198,
     "days": [
       {
         "date": "2026-09-08",
@@ -509,22 +511,22 @@
       },
       {
         "date": "2026-12-28",
-        "count": 4
+        "count": 198
       }
     ]
   },
   "languages": [
     {
-      "name": "TypeScript",
-      "repos": 21
-    },
-    {
       "name": "JavaScript",
       "repos": 21
     },
     {
+      "name": "TypeScript",
+      "repos": 21
+    },
+    {
       "name": "HTML",
-      "repos": 20
+      "repos": 19
     },
     {
       "name": "PHP",
@@ -543,7 +545,7 @@
       "repos": 4
     },
     {
-      "name": "Vue",
+      "name": "Blade",
       "repos": 2
     }
   ],
@@ -553,7 +555,7 @@
         "name": "Creative-Button-Hover-Effects",
         "url": "https://github.com/charlespura/Creative-Button-Hover-Effects",
         "stars": 2,
-        "pushed_at": "2026-11-12T05:54:14Z",
+        "pushed_at": "2026-12-28T05:13:58Z",
         "description": ""
       },
       {
@@ -564,6 +566,27 @@
         "description": ""
       },
       {
+        "name": "githubstats",
+        "url": "https://github.com/charlespura/githubstats",
+        "stars": 1,
+        "pushed_at": "2026-12-28T06:04:44Z",
+        "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
+      },
+      {
+        "name": "atiera-night-shift",
+        "url": "https://github.com/charlespura/atiera-night-shift",
+        "stars": 1,
+        "pushed_at": "2026-12-28T05:14:14Z",
+        "description": "First-person horror-mystery game set in the ATIERA Hotel (Godot 4)"
+      },
+      {
+        "name": "Atiera-Hotel-And-Restaurant",
+        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
+        "stars": 1,
+        "pushed_at": "2026-12-28T05:13:51Z",
+        "description": "A comprehensive HR Management System built with PHP, MySQL, Firebase, and Discord integration, featuring attendance tracking, shift scheduling, leave and claims management, timesheets, analytics, QR sign-in, AI chatbot, and role-based access control."
+      },
+      {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
         "stars": 1,
@@ -571,71 +594,50 @@
         "description": "Config files for my GitHub profile."
       },
       {
-        "name": "gtihubstats",
-        "url": "https://github.com/charlespura/gtihubstats",
-        "stars": 1,
-        "pushed_at": "2026-12-27T02:56:47Z",
-        "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
-      },
-      {
-        "name": "Atiera-Hotel-And-Restaurant",
-        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
-        "stars": 1,
-        "pushed_at": "2026-12-25T14:42:43Z",
-        "description": "A comprehensive HR Management System built with PHP, MySQL, Firebase, and Discord integration, featuring attendance tracking, shift scheduling, leave and claims management, timesheets, analytics, QR sign-in, AI chatbot, and role-based access control."
-      },
-      {
-        "name": "atiera-night-shift",
-        "url": "https://github.com/charlespura/atiera-night-shift",
-        "stars": 1,
-        "pushed_at": "2026-12-23T10:38:19Z",
-        "description": "First-person horror-mystery game set in the ATIERA Hotel (Godot 4)"
-      },
-      {
-        "name": "charlespura.github.io",
-        "url": "https://github.com/charlespura/charlespura.github.io",
+        "name": "zoo-plant",
+        "url": "https://github.com/charlespura/zoo-plant",
         "stars": 0,
-        "pushed_at": "2026-12-28T03:28:18Z",
+        "pushed_at": "2026-12-28T05:14:22Z",
+        "description": "An interactive web platform to explore, learn, and discover the fascinating world of plants and animals. Built with PHP, MySQL, and modern web technologies."
+      },
+      {
+        "name": "task-manager",
+        "url": "https://github.com/charlespura/task-manager",
+        "stars": 0,
+        "pushed_at": "2026-12-28T05:14:21Z",
         "description": ""
-      },
-      {
-        "name": "hardware-ims",
-        "url": "https://github.com/charlespura/hardware-ims",
-        "stars": 0,
-        "pushed_at": "2026-12-27T18:32:38Z",
-        "description": "Inventory, online ordering & POS for a hardware store — Laravel 13, Inertia, React, TypeScript, Tailwind"
       }
     ],
     "recent": [
       {
-        "name": "charlespura.github.io",
-        "url": "https://github.com/charlespura/charlespura.github.io",
-        "pushed_at": "2026-12-28T03:28:18Z"
+        "name": "githubstats",
+        "url": "https://github.com/charlespura/githubstats",
+        "pushed_at": "2026-12-28T06:04:44Z"
       },
       {
-        "name": "hardware-ims",
-        "url": "https://github.com/charlespura/hardware-ims",
-        "pushed_at": "2026-12-27T18:32:38Z"
+        "name": "zoo-plant",
+        "url": "https://github.com/charlespura/zoo-plant",
+        "pushed_at": "2026-12-28T05:14:22Z"
       },
       {
-        "name": "charlespura",
-        "url": "https://github.com/charlespura/charlespura",
-        "pushed_at": "2026-12-27T10:28:24Z"
+        "name": "task-manager",
+        "url": "https://github.com/charlespura/task-manager",
+        "pushed_at": "2026-12-28T05:14:21Z"
       },
       {
-        "name": "gtihubstats",
-        "url": "https://github.com/charlespura/gtihubstats",
-        "pushed_at": "2026-12-27T02:56:47Z"
+        "name": "palengkekiosk-crud",
+        "url": "https://github.com/charlespura/palengkekiosk-crud",
+        "pushed_at": "2026-12-28T05:14:20Z"
       },
       {
-        "name": "Atiera-Hotel-And-Restaurant",
-        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
-        "pushed_at": "2026-12-25T14:42:43Z"
+        "name": "qrcode-generator",
+        "url": "https://github.com/charlespura/qrcode-generator",
+        "pushed_at": "2026-12-28T05:14:20Z"
       },
       {
-        "name": "To-Do-List-Python",
-        "url": "https://github.com/charlespura/To-Do-List-Python",
-        "pushed_at": "2026-12-24T06:29:33Z"
+        "name": "project-sia",
+        "url": "https://github.com/charlespura/project-sia",
+        "pushed_at": "2026-12-28T05:14:20Z"
       }
     ]
   }
