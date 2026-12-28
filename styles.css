@@ -239,6 +239,10 @@ body {
   margin-top: 14px;
 }
 
+.footer a {
+  color: inherit;
+}
+
 .streakBar {
   height: 10px;
   background: color-mix(in srgb, var(--pill) 70%, transparent);

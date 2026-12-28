@@ -47,3 +47,7 @@ And link the dashboard:
 ## Local preview
 
 Open `index.html` in a browser (or serve the folder with any static server). The UI reads `stats.json`.
+
+---
+
+Built by [Charles Pura](https://charlespuraportfolio.vercel.app) · [GitHub](https://github.com/charlespura)
