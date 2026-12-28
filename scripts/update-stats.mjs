@@ -196,6 +196,7 @@ function renderSvg(stats) {
   const login = stats.user.login;
   const total = stats.contributions.total;
   const repos = stats.user.repos;
+  const reposLabel = stats.user.private_repos ? `Repos (${stats.user.private_repos} private)` : "Repos";
   const followers = stats.user.followers;
   const following = stats.user.following;
   const current = stats.streaks.current.days;
@@ -297,7 +298,9 @@ function renderSvg(stats) {
     <rect x="126" y="0" width="116" height="54" rx="12" fill="rgba(13,17,23,0.55)" stroke="rgba(48,54,61,0.75)"/>
     <rect x="252" y="0" width="116" height="54" rx="12" fill="rgba(13,17,23,0.55)" stroke="rgba(48,54,61,0.75)"/>
 
-    <text x="14" y="20" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial" font-size="11">Repos</text>
+    <text x="14" y="20" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial" font-size="11">${esc(
+      reposLabel
+    )}</text>
     <text x="14" y="40" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial" font-size="18" font-weight="780">${esc(
       repos
     )}</text>
@@ -376,7 +379,10 @@ query($login: String!) {
   user(login: $login) {
     login
     name
-    repositories(privacy: PUBLIC) { totalCount }
+    publicRepos: repositories(privacy: PUBLIC, ownerAffiliations: OWNER) { totalCount }
+    # Only the number of private repositories is asked for, never their names.
+    # The token needs the "repo" scope for this. Without it, GitHub answers 0.
+    privateRepos: repositories(privacy: PRIVATE, ownerAffiliations: OWNER) { totalCount }
     allRepos: repositories(
       first: 100
       privacy: PUBLIC
@@ -459,13 +465,18 @@ const recentRepos = [...ownedNonForks]
     pushed_at: r.pushedAt
   }));
 
+const publicCount = user.publicRepos.totalCount;
+const privateCount = user.privateRepos.totalCount;
+
 const stats = {
   generated_at: new Date().toISOString(),
   pages: { base_url: PAGES_BASE_URL },
   user: {
     login: user.login,
     name: user.name,
-    repos: user.repositories.totalCount,
+    repos: publicCount + privateCount,
+    public_repos: publicCount,
+    private_repos: privateCount,
     followers: user.followers.totalCount,
     following: user.following.totalCount
   },
@@ -492,6 +503,8 @@ console.log(
     {
       ok: true,
       user: stats.user.login,
+      public_repos: publicCount,
+      private_repos: privateCount,
       total: stats.contributions.total,
       current_streak_days: stats.streaks.current.days,
       longest_streak_days: stats.streaks.longest.days,

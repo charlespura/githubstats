@@ -220,7 +220,8 @@ async function load() {
 
   $("name").textContent = data?.user?.name ?? "—";
   $("username").textContent = data?.user?.login ?? "—";
-  $("repos").textContent = data?.user?.repos ?? "—";
+  const { repos, public_repos: publicRepos, private_repos: privateRepos } = data?.user ?? {};
+  $("repos").textContent = privateRepos ? `${repos} (${publicRepos} public, ${privateRepos} private)` : repos ?? "—";
   $("followers").textContent = data?.user?.followers ?? "—";
   $("following").textContent = data?.user?.following ?? "—";
 

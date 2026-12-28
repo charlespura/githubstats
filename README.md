@@ -11,6 +11,7 @@ GitHub README files **cannot run JavaScript** (and iframes/scripts are blocked),
 
 2. Create a PAT (classic)
    - Scopes (minimum): `read:user` (optional: `public_repo`)
+   - To count your private repositories too, add the `repo` scope. Only the number is published, never the names.
 
 3. Add repo secret
    - Repo → Settings → Secrets and variables → Actions → **New repository secret**
