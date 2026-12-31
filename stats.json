@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:50:10.542Z",
+  "generated_at": "2026-12-31T03:56:43.698Z",
   "pages": {
     "base_url": "https://charlespura.github.io/githubstats"
   },
@@ -9,33 +9,33 @@
     "repos": 106,
     "public_repos": 98,
     "private_repos": 8,
-    "followers": 28,
-    "following": 5
+    "followers": 29,
+    "following": 6
   },
   "range": {
     "from": "2025-12-28",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "contributions": {
-    "total": 5439
+    "total": 5489
   },
   "streaks": {
     "current": {
-      "days": 291,
+      "days": 292,
       "from": "2026-03-15",
-      "to": "2026-12-30"
+      "to": "2026-12-31"
     },
     "longest": {
-      "days": 291,
+      "days": 292,
       "from": "2026-03-15",
-      "to": "2026-12-30"
+      "to": "2026-12-31"
     }
   },
   "milestones": {
-    "current": 291,
+    "current": 292,
     "next": 365,
     "previous": 180,
-    "progress": 0.6,
+    "progress": 0.6054054054054054,
     "milestones": [
       7,
       14,
@@ -65,10 +65,6 @@
     "weeks": 16,
     "max": 236,
     "days": [
-      {
-        "date": "2026-09-10",
-        "count": 12
-      },
       {
         "date": "2026-09-11",
         "count": 24
@@ -511,7 +507,11 @@
       },
       {
         "date": "2026-12-30",
-        "count": 6
+        "count": 31
+      },
+      {
+        "date": "2026-12-31",
+        "count": 25
       }
     ]
   },
@@ -566,25 +566,25 @@
         "description": ""
       },
       {
-        "name": "Atiera-Hotel-And-Restaurant",
-        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
-        "stars": 1,
-        "pushed_at": "2026-12-30T00:57:58Z",
-        "description": "Hotel and restaurant management system (ERP) built with Laravel 13, React 19 and MariaDB. Covers front desk, POS and kitchen, HR and payroll, inventory, fleet and accounting, plus a guest website, careers site, lobby kiosk and an AI assistant, in English and Filipino."
-      },
-      {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
         "stars": 1,
-        "pushed_at": "2026-12-29T11:16:45Z",
+        "pushed_at": "2026-12-30T10:54:37Z",
         "description": "Config files for my GitHub profile."
       },
       {
         "name": "githubstats",
         "url": "https://github.com/charlespura/githubstats",
         "stars": 1,
-        "pushed_at": "2026-12-29T05:01:07Z",
+        "pushed_at": "2026-12-30T03:50:11Z",
         "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
+      },
+      {
+        "name": "Atiera-Hotel-And-Restaurant",
+        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
+        "stars": 1,
+        "pushed_at": "2026-12-30T00:57:58Z",
+        "description": "Hotel and restaurant management system (ERP) built with Laravel 13, React 19 and MariaDB. Covers front desk, POS and kitchen, HR and payroll, inventory, fleet and accounting, plus a guest website, careers site, lobby kiosk and an AI assistant, in English and Filipino."
       },
       {
         "name": "atiera-night-shift",
@@ -594,35 +594,40 @@
         "description": "First-person horror-mystery game set in the ATIERA Hotel (Godot 4)"
       },
       {
+        "name": "Client-Project-Payment-Management-System",
+        "url": "https://github.com/charlespura/Client-Project-Payment-Management-System",
+        "stars": 0,
+        "pushed_at": "2026-12-31T03:27:04Z",
+        "description": "PHP & MySQL client project management system with payment tracking, revenue analytics, CRUD operations, and Tailwind CSS dashboard."
+      },
+      {
         "name": "zoo-plant",
         "url": "https://github.com/charlespura/zoo-plant",
         "stars": 0,
         "pushed_at": "2026-12-28T05:14:22Z",
         "description": "An interactive web platform to explore, learn, and discover the fascinating world of plants and animals. Built with PHP, MySQL, and modern web technologies."
-      },
-      {
-        "name": "task-manager",
-        "url": "https://github.com/charlespura/task-manager",
-        "stars": 0,
-        "pushed_at": "2026-12-28T05:14:21Z",
-        "description": ""
       }
     ],
     "recent": [
       {
-        "name": "Atiera-Hotel-And-Restaurant",
-        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
-        "pushed_at": "2026-12-30T00:57:58Z"
+        "name": "Client-Project-Payment-Management-System",
+        "url": "https://github.com/charlespura/Client-Project-Payment-Management-System",
+        "pushed_at": "2026-12-31T03:27:04Z"
       },
       {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
-        "pushed_at": "2026-12-29T11:16:45Z"
+        "pushed_at": "2026-12-30T10:54:37Z"
       },
       {
         "name": "githubstats",
         "url": "https://github.com/charlespura/githubstats",
-        "pushed_at": "2026-12-29T05:01:07Z"
+        "pushed_at": "2026-12-30T03:50:11Z"
+      },
+      {
+        "name": "Atiera-Hotel-And-Restaurant",
+        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
+        "pushed_at": "2026-12-30T00:57:58Z"
       },
       {
         "name": "zoo-plant",
@@ -633,11 +638,6 @@
         "name": "task-manager",
         "url": "https://github.com/charlespura/task-manager",
         "pushed_at": "2026-12-28T05:14:21Z"
-      },
-      {
-        "name": "palengkekiosk-crud",
-        "url": "https://github.com/charlespura/palengkekiosk-crud",
-        "pushed_at": "2026-12-28T05:14:20Z"
       }
     ]
   }
